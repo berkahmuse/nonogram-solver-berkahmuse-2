@@ -1,6 +1,8 @@
 # Nonogram solver
 
 [![make.fun](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/c/nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/berkahmuse/nonogram-solver-berkahmuse-2/rank.svg)](https://make.fun/c/nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/berkahmuse/nonogram-solver-berkahmuse-2/reward.svg)](https://make.fun/c/nonogram-solver-01-run-20261202)
 
 Entry for the make.fun nonogram solver competition. `main.ts` (Node 22, no
 dependencies) reads every `/input/<id>/puzzle.txt` and writes
